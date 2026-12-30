@@ -16,11 +16,6 @@ I investigate security incidents, analyze malware and automate incident handling
 - **Security:** Splunk (SPL), CrowdStrike Falcon, Cortex XDR, Check Point, Palo Alto Networks, Fortinet, Cisco Firepower
 - **Code:** Python, JavaScript (Node.js), C++, Assembly
 
-## Projects
-
-- [Neura_alfa](https://github.com/OscarAguilar15/Neura_alfa): C compiler written in Elixir (university team project)
-- [ProyectoGrafica](https://github.com/OscarAguilar15/ProyectoGrafica): animated 3D scene in C++ and OpenGL (university team project)
-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/oscar-aguilar-gonzalez-933b03236) · [aguilargonzalezoscar15@gmail.com](mailto:aguilargonzalezoscar15@gmail.com)
